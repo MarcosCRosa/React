@@ -1,7 +1,13 @@
-﻿
-function Home() {
+﻿interface HomeProps {
+  titulo: string
+  mensagem: string
+  
+}
+function Home({titulo, mensagem}: HomeProps) {
   return (
-    <div>Componente Home</div>
+    <div>
+      <h1>{titulo}{mensagem}</h1>
+    </div>
   )
 }
 
